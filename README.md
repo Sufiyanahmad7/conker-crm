@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Conker CRM
 
 Modern CRM landing page built with **React + Vite + TypeScript**.
@@ -88,3 +89,7 @@ Colors are defined in `src/styles/colors.ts`:
 | `contact-page`   | `ContactPage`   | Full contact form      |
 
 Navigation is handled client-side via a `navigate(page, sectionId?)` function passed as props — no router dependency needed.
+=======
+# conker-crm
+Conker CRM is a web-based Customer Relationship Management (CRM) system designed to capture, manage, and analyze leads generated from social media platforms.
+>>>>>>> d785874ebbe1fa5f4659d5c71cef9c0ee61c2ab2
